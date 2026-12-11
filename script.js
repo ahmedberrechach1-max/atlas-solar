@@ -1,9 +1,9 @@
 (() => {
   'use strict';
 
-  // Static hosting has no server to receive the form.
-  // Leave empty for demo mode, or paste a Formspree / Netlify / Getform endpoint to send real requests.
-  const FORM_ENDPOINT = '';
+  // FormSubmit forwards the request to the address below (the same service the portfolio uses).
+  // First submission sends an activation e-mail to that address; after that every request is delivered.
+  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/ahmed.berrechach1@gmail.com';
 
   // Rough assumptions for the estimator (illustrative only)
   const SAVING_RATE = 0.3;        // share of the bill saved on average
@@ -85,6 +85,9 @@
     if (!v('bill') || Number(v('bill')) <= 0) return fail('Indiquez le montant moyen de votre facture mensuelle, en dirhams.', f.bill);
 
     const payload = Object.fromEntries(new FormData(form));
+    payload._subject = 'Nouvelle demande de devis - Atlas Solar (concept)';
+    payload._template = 'table';
+    payload._captcha = 'false';
     const btn = $('#q-submit');
     btn.disabled = true;
     btn.textContent = 'Envoi en cours';
@@ -96,7 +99,8 @@
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify(payload)
         });
-        if (!res.ok) throw new Error('bad status');
+        const out = await res.json().catch(() => ({}));
+        if (!res.ok || String(out.success) === 'false') throw new Error('bad status');
       } else {
         await new Promise((r) => setTimeout(r, 500)); // demo mode
       }
@@ -122,3 +126,4 @@
     form.elements.company.focus();
   });
 })();
+
