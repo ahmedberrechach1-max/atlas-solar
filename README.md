@@ -1,20 +1,18 @@
 # Atlas Solar
 
-Concept project: fictional solar panel company for business clients, built for a portfolio. All figures are illustrative.
+Concept project: fictional solar installer for businesses, built for a portfolio.
 
-- Pure HTML, CSS and JavaScript. No server needed.
-- Conversion-focused landing page: clear offer, 4-step method, key numbers, savings estimator, FAQ, quote request form.
-- The estimator value is carried into the quote form.
-- Form validation with specific error messages and a confirmation screen.
+Live: https://ahmedberrechach1-max.github.io/atlas-solar/
 
-## The form in demo mode
+- Static landing page (HTML, CSS, JavaScript). No build step, served from the repository root.
+- Savings estimator, count-up stats, FAQ, quote form.
+- The quote form posts to FormSubmit (https://formsubmit.co), which forwards each request to
+  ahmed.berrechach1@gmail.com. No backend, no API key. The first submission triggers a one-time
+  activation e-mail to that address.
 
-Static hosting cannot receive form data. As delivered, the form validates and shows the confirmation screen, but sends nothing.
+## Before publishing
 
-To receive real requests for free, create a form on Formspree (or Netlify Forms, Getform) and paste its URL in `script.js`:
+1. Change the FormSubmit address in `script.js` (`FORM_ENDPOINT`) to the client's own e-mail.
+2. Replace the illustrative figures (120+ sites, 18 MWc, 30 %, 25 years) with the client's real ones.
 
-```js
-const FORM_ENDPOINT = 'https://formspree.io/f/your-id';
-```
-
-Free hosting: drag this folder to Netlify Drop, or push it to GitHub Pages.
+The company and its figures are fictional.
