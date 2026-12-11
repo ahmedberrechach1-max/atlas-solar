@@ -39,7 +39,7 @@
     <a href="#estimate">Estimation</a>
     <a href="#faq">Questions</a>
   </nav>
-  <a class="btn btn-green btn-sm" href="#quote">Demander un devis</a>
+  <a class="btn btn-green btn-sm" href="#quote">Parler du projet</a>
 </header>
 
 <main id="top">
@@ -53,7 +53,7 @@
         <li>Suivi de la production en ligne pendant 10 ans</li>
       </ul>
       <div class="hero-actions">
-        <a class="btn btn-green" href="#quote">Demander un devis gratuit</a>
+        <a class="btn btn-green" href="#quote">Parlons du projet</a>
         <a class="btn btn-outline" href="#estimate">Estimer mes économies</a>
       </div>
     </div>
@@ -122,7 +122,7 @@
         <p class="result-label">Économie estimée par an</p>
         <p class="result-big" id="save">–</p>
         <p class="result-sub" id="payback">–</p>
-        <a class="btn btn-green" href="#quote" id="to-quote">Recevoir une étude précise</a>
+        <a class="btn btn-green" href="#quote">Parlons du projet</a>
       </div>
     </div>
   </section>
@@ -162,45 +162,21 @@
   <section class="section quote" id="quote">
     <div class="quote-grid">
       <div class="quote-intro">
-        <h2>Demandez votre devis</h2>
-        <p>Remplissez le formulaire. Un ingénieur vous rappelle sous 48 heures ouvrées pour planifier l'étude.</p>
+        <h2>Parlons du projet</h2>
+        <p>Le formulaire de devis n'est pas actif sur cette démonstration. Le contact se fait par e-mail.</p>
         <ul class="ticks light">
-          <li>Gratuit et sans engagement</li>
-          <li>Réponse sous 48 heures ouvrées</li>
-          <li>Vos données ne sont jamais revendues</li>
+          <li>Démonstration : aucune donnée collectée</li>
+          <li>Un vrai formulaire demanderait un back-end et une page de confidentialité</li>
+          <li>Contact direct par e-mail</li>
         </ul>
       </div>
 
-      <form id="quote-form" novalidate>
-        <div class="two">
-          <label class="field"><span>Société</span><input name="company" type="text" autocomplete="organization" required></label>
-          <label class="field"><span>Secteur</span>
-            <select name="sector" required>
-              <option value="">Choisir</option>
-              <option>Industrie</option><option>Entrepôt et logistique</option><option>Hôtellerie</option>
-              <option>Agriculture</option><option>Commerce</option><option>Autre</option>
-            </select>
-          </label>
-        </div>
-        <div class="two">
-          <label class="field"><span>Nom du contact</span><input name="contact" type="text" autocomplete="name" required></label>
-          <label class="field"><span>Téléphone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-        </div>
-        <label class="field"><span>E-mail professionnel</span><input name="email" type="email" autocomplete="email" required></label>
-        <div class="two">
-          <label class="field"><span>Facture mensuelle (MAD)</span><input name="bill" type="number" min="0" step="1000" inputmode="numeric" placeholder="30000" required></label>
-          <label class="field"><span>Surface de toiture (m²)</span><input name="roof" type="number" min="0" step="10" inputmode="numeric" placeholder="800"></label>
-        </div>
-        <label class="field"><span>Précisions (optionnel)</span><textarea name="message" rows="3"></textarea></label>
-        <p class="error" id="q-error" role="alert" hidden></p>
-        <button class="btn btn-green btn-block" type="submit" id="q-submit">Envoyer ma demande</button>
-      </form>
-
-      <div class="done" id="done" hidden tabindex="-1" role="status">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f9e63"/><path d="M6.5 12.5l3.8 3.8 7.2-7.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>Demande bien reçue</h3>
-        <p id="done-text"></p>
-        <button class="btn btn-outline-dark" type="button" id="new-request">Envoyer une autre demande</button>
+      <div class="done" id="contact">
+        <h3>Aucun formulaire n'est actif</h3>
+        <p>Ceci est un projet de démonstration : Atlas Solar est une entreprise fictive et cette page ne collecte aucune donnée personnelle. Aucun nom, téléphone, e-mail ni message n'est demandé, envoyé ou stocké.</p>
+        <p>Pour parler du projet ou d'un site du même type, écrivez directement :</p>
+        <a class="btn btn-green" href="mailto:ahmed.berrechach1@gmail.com?subject=Atlas%20Solar%20-%20projet%20de%20demonstration">Écrire à Ahmed Berrechach</a>
+        <p class="fine">Le bouton ouvre votre logiciel de messagerie. Sur un vrai site client, une demande de devis passerait par un formulaire relié à un back-end, avec une page de confidentialité.</p>
       </div>
     </div>
   </section>
